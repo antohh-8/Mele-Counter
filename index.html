@@ -471,6 +471,13 @@ campo.oninput = () => {
   s[1]();
 };
 document.getElementById('chiudi').onclick = () => { schermo.hidden = true; window.speechSynthesis?.cancel(); };
+</script> <script>
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', () => {
+      navigator.serviceWorker.register('/sw.js');
+    });
+  }
 </script>
+
 </body>
 </html>

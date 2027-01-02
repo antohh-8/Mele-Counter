@@ -559,7 +559,7 @@ document.getElementById('x-caso').onclick = () => {
   scegli(id);
   scrivi('x-risposta', 'La sorte ha scelto: ' + nomeDi(id));
 };
-const oracoli = ['Una banana ti osserva. Comportati bene.', 'Oggi il kiwi è dalla tua parte.', 'Grandi cose in arrivo, forse un mandarino.', 'Il camion dell’immondizia sa dove abiti.', 'Le pere dicono di sì. Le pesche ci stanno pensando.'];
+const oracoli = ['Una banana ti osserva. Comportati bene.', 'Oggi il kiwi è dalla tua parte.', 'Grandi cose in arrivo, forse un mandarino.', 'Il camion dell’immondizia sa dove abiti.', 'Le pere dicono di sì. Le pesche ci stanno pensando.', 'Le more non risponderanno.', 'Il mango vuole essere mangiato.'];
 document.getElementById('x-oracolo').onclick = () => scrivi('x-risposta', oracoli[Math.floor(Math.random()*oracoli.length)]);
 document.getElementById('x-disco').onclick = () => document.body.classList.toggle('disco');
 extra();
